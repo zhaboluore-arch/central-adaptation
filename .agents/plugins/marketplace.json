@@ -1,0 +1,20 @@
+{
+  "name": "central-adaptation",
+  "interface": {
+    "displayName": "中央适配（Central Adaptation）"
+  },
+  "plugins": [
+    {
+      "name": "central-adaptation",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "central-gateway": {
+      "command": "python",
+      "args": [
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "run_gateway.py"
+      ]
+    }
+  }
+}

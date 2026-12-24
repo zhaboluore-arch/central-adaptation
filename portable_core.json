@@ -1,0 +1,129 @@
+{
+  "schema": "central-portable-core/1",
+  "generated_at": "2026-12-24T10:42:36+08:00",
+  "summary": {
+    "modules_total": 12,
+    "modules_present": 12,
+    "portable_ready_zero_hardcode": 8,
+    "total_kb": 242.2
+  },
+  "modules": [
+    {
+      "id": "central-core",
+      "path": "core/central_core.py",
+      "role": "零依赖公共基础库",
+      "exists": true,
+      "bytes": 8648,
+      "hardcoded_path_hits": [],
+      "portable_ready": true
+    },
+    {
+      "id": "central-cli",
+      "path": "中央.py",
+      "role": "统一查询与索引入口",
+      "exists": true,
+      "bytes": 34456,
+      "hardcoded_path_hits": [],
+      "portable_ready": true
+    },
+    {
+      "id": "central-gateway",
+      "path": "中央网关/server.py",
+      "role": "stdlib stdio MCP 网关",
+      "exists": true,
+      "bytes": 63372,
+      "hardcoded_path_hits": [
+        "C:/Users/Administrator",
+        "C:/中枢核心/中央"
+      ],
+      "portable_ready": false
+    },
+    {
+      "id": "central-onboarding",
+      "path": "技能卡/central-onboarding/SKILL.md",
+      "role": "跨宿主 L2 记忆上手卡",
+      "exists": true,
+      "bytes": 5838,
+      "hardcoded_path_hits": [
+        "C:\\中枢核心\\中央"
+      ],
+      "portable_ready": false
+    },
+    {
+      "id": "craft-gate",
+      "path": "能力库/工具/craft_gate.py",
+      "role": "12 条跨模态品味硬门",
+      "exists": true,
+      "bytes": 25777,
+      "hardcoded_path_hits": [
+        "D:/video-studio"
+      ],
+      "portable_ready": false
+    },
+    {
+      "id": "taste-compiler",
+      "path": "能力库/工具/taste_compiler.py",
+      "role": "个人审美参数回流编译器",
+      "exists": true,
+      "bytes": 9049,
+      "hardcoded_path_hits": [],
+      "portable_ready": true
+    },
+    {
+      "id": "coop-diff",
+      "path": "能力库/工具/coop_diff.py",
+      "role": "人机原生工程热协同差分",
+      "exists": true,
+      "bytes": 14581,
+      "hardcoded_path_hits": [],
+      "portable_ready": true
+    },
+    {
+      "id": "gemini-bridge",
+      "path": "Gemini_Bridge/bridge.py",
+      "role": "端云四抽屉 MCP 桥接守护",
+      "exists": true,
+      "bytes": 52998,
+      "hardcoded_path_hits": [
+        "C:/中枢核心/中央"
+      ],
+      "portable_ready": false
+    },
+    {
+      "id": "mobile-ops",
+      "path": "Gemini_Bridge/mobile_ops.py",
+      "role": "移动端晨报与灵感直入",
+      "exists": true,
+      "bytes": 6586,
+      "hardcoded_path_hits": [],
+      "portable_ready": true
+    },
+    {
+      "id": "memory-digest",
+      "path": "千问/memory_digest.py",
+      "role": "跨宿主开工决策记忆胶囊",
+      "exists": true,
+      "bytes": 7600,
+      "hardcoded_path_hits": [],
+      "portable_ready": true
+    },
+    {
+      "id": "code-mentor",
+      "path": "千问/code_mentor.py",
+      "role": "AST 活体代码导师",
+      "exists": true,
+      "bytes": 8254,
+      "hardcoded_path_hits": [],
+      "portable_ready": true
+    },
+    {
+      "id": "arena-bridge",
+      "path": "安装/arena_bridge.py",
+      "role": "擂台到沙箱安装闭环桥",
+      "exists": true,
+      "bytes": 10886,
+      "hardcoded_path_hits": [],
+      "portable_ready": true
+    }
+  ]
+}

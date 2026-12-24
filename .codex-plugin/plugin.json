@@ -1,0 +1,34 @@
+{
+  "name": "central-adaptation",
+  "version": "1.0.0",
+  "description": "中央（C:/中枢核心/中央）双向适配插件：29 张中央技能卡（central-onboarding 记忆性上手/路由卡，central-gateway / central-cli / asset-ledger / flow-runner / automation-runner / delegation-center / free-compute-pool / origin-tools 及工具卡、工作台卡）与 central-gateway MCP 服务器（stdio，25 工具）。",
+  "author": {
+    "name": "OriginField 原场"
+  },
+  "keywords": [
+    "originfield",
+    "central",
+    "central-gateway",
+    "skills",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "中央适配（Central Adaptation）",
+    "shortDescription": "中央技能卡 29 张 + central-gateway MCP",
+    "longDescription": "把 C:/中枢核心/中央 的双向适配层装进 Codex：29 张中央技能卡（新会话先读 central-onboarding 上手/路由卡）与 central-gateway MCP 服务器（stdio，25 个工具）。MCP 配置写死本机路径 C:/中枢核心/中央。",
+    "developerName": "OriginField 原场",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "用 central-onboarding 卡带我上手中央",
+      "看看中央现在有什么能力",
+      "调 central-gateway 查中央状态"
+    ]
+  }
+}

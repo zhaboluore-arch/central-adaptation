@@ -1,0 +1,19 @@
+{
+  "name": "central-adaptation",
+  "description": "OriginField 原场 · 中央双向适配插件市场（Grok 侧索引，插件在仓库根 ./）",
+  "owner": {
+    "name": "OriginField 原场"
+  },
+  "plugins": [
+    {
+      "name": "central-adaptation",
+      "description": "中央（C:/中枢核心/中央）双向适配插件：29 张中央技能卡（central-onboarding 记忆性上手/路由卡，central-gateway / central-cli / asset-ledger / flow-runner / automation-runner / delegation-center / free-compute-pool / origin-tools 及工具卡、工作台卡）与 central-gateway MCP 服务器（stdio，25 工具）。",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": {
+        "type": "local",
+        "path": "./"
+      }
+    }
+  ]
+}

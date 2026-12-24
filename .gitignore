@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# local temp / backups
+*.tmp
+*.temp
+*.bak
+*.bak-*
+*.before-*
+*.log
+.cache/
+tmp/
